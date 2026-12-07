@@ -64,33 +64,3 @@
 | 31 | 12. Cloud, Docker, Kubernetes & CI/CD (Part 2/2) | `Q2416–Q2463` | 48 | [`12-cloud-docker-kubernetes-ci-cd-p2.md`](12-cloud-docker-kubernetes-ci-cd-p2.md) |
 | 32 | 13. Testing, Observability, Git & Production Engineering (Part 1/2) | `Q2464–Q2563` | 100 | [`13-testing-observability-git-production-engineering-p1.md`](13-testing-observability-git-production-engineering-p1.md) |
 | 33 | 13. Testing, Observability, Git & Production Engineering (Part 2/2) | `Q2564–Q2594` | 31 | [`13-testing-observability-git-production-engineering-p2.md`](13-testing-observability-git-production-engineering-p2.md) |
-
-## Coverage by Source Creator
-
-| Source File | Source Items | Valid Merged | Surviving Unique Questions |
-|---|---:|---:|---:|
-| `amigoscode_reels.md` | 32 | 29 | 29 |
-| `arjaythedev_reels.md` | 199 | 194 | 189 |
-| `backend_morphism_reels.md` | 154 | 153 | 120 |
-| `backend_with_sushil_reels.md` | 159 | 155 | 76 |
-| `blackcask_reels.md` | 133 | 131 | 125 |
-| `bytebytego_reels.md` | 12 | 12 | 12 |
-| `cloud_career_accelerate_reels.md` | 6 | 6 | 5 |
-| `code_with_mayank_reels.md` | 33 | 33 | 23 |
-| `codenexuswithashish_reels.md` | 187 | 187 | 179 |
-| `codewithsushant_reels.md` | 275 | 270 | 247 |
-| `darpansharma_reels.md` | 115 | 103 | 81 |
-| `datadriveninsights_reels.md` | 257 | 256 | 248 |
-| `dietcokecode_reels.md` | 73 | 73 | 71 |
-| `hey_danish_reels.md` | 60 | 60 | 37 |
-| `himanshu_raj_singour_reels.md` | 46 | 40 | 28 |
-| `intelliguru_reels.md` | 117 | 110 | 100 |
-| `latentism_reels.md` | 28 | 28 | 28 |
-| `pradeep_chaudhary_reels.md` | 315 | 267 | 254 |
-| `roadside_coder_reels.md` | 83 | 83 | 72 |
-| `techgrowthpath_reels.md` | 394 | 344 | 237 |
-| `techworld_with_nana_reels.md` | 14 | 13 | 13 |
-| `the_faction_group_llc_reels.md` | 328 | 328 | 303 |
-| `the_seniordev_diaries_reels.md` | 32 | 32 | 26 |
-| `ymantriitalks_reels.md` | 109 | 93 | 91 |
-| **Total** | **3161** | **3000** | **2594** |
