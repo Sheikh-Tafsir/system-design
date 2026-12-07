@@ -15,8 +15,9 @@
 ## Quick Section Outline
 
 <details>
-<summary><strong>1. 🧮 Section 1: CS Fundamentals</strong> (22 sections) — <a href="01-cs-fundamentals.md">open chapter</a></summary>
+<summary><strong>1. 🧮 Section 1: CS Fundamentals</strong> (22 sections)</summary>
 
+- **Full Chapter:** [🧮 Section 1: CS Fundamentals](01-cs-fundamentals.md)
 1. [🌐 The Big Picture: Why Computer Science Fundamentals Matter](01-cs-fundamentals.md#topic-1)
 2. [🧵 1. Processes and Threads](01-cs-fundamentals.md#topic-2)
 3. [🔄 2. Context Switching](01-cs-fundamentals.md#topic-3)
@@ -43,8 +44,9 @@
 </details>
 
 <details>
-<summary><strong>2. 🧩 Section 2: Low-Level Design (LLD)</strong> (21 sections) — <a href="02-low-level-design.md">open chapter</a></summary>
+<summary><strong>2. 🧩 Section 2: Low-Level Design (LLD)</strong> (21 sections)</summary>
 
+- **Full Chapter:** [🧩 Section 2: Low-Level Design (LLD)](02-low-level-design.md)
 1. [🗺️ The Big Picture: Low-Level Design — Writing Code That Scales](02-low-level-design.md#topic-1)
 2. [1. 🏛️ OOP Pillars: Encapsulation, Inheritance, Polymorphism, Abstraction](02-low-level-design.md#topic-2)
 3. [2. ⚖️ SOLID Principles: The Five Laws of Scalable Architecture](02-low-level-design.md#topic-3)
@@ -70,8 +72,9 @@
 </details>
 
 <details>
-<summary><strong>3. 🏛️ Section 3: High-Level Design (HLD) & Databases</strong> (43 sections) — <a href="03-high-level-design-and-databases.md">open chapter</a></summary>
+<summary><strong>3. 🏛️ Section 3: High-Level Design (HLD) & Databases</strong> (43 sections)</summary>
 
+- **Full Chapter:** [🏛️ Section 3: High-Level Design (HLD) & Databases](03-high-level-design-and-databases.md)
 1. [🗺️ The Big Picture](03-high-level-design-and-databases.md#topic-1)
 2. [1. 📈 Scalability: Vertical vs. Horizontal, Bottlenecks & Scaling Strategies](03-high-level-design-and-databases.md#topic-2)
 3. [2. ⚖️ Load Balancing & Reverse Proxies: L4/L7 Routing & Algorithms](03-high-level-design-and-databases.md#topic-3)
@@ -119,8 +122,9 @@
 </details>
 
 <details>
-<summary><strong>4. ☁️ Section 4: DevOps & Cloud Infrastructure</strong> (22 sections) — <a href="04-devops-and-cloud-infrastructure.md">open chapter</a></summary>
+<summary><strong>4. ☁️ Section 4: DevOps & Cloud Infrastructure</strong> (22 sections)</summary>
 
+- **Full Chapter:** [☁️ Section 4: DevOps & Cloud Infrastructure](04-devops-and-cloud-infrastructure.md)
 1. [🌐 The Big Picture: From Code to Production](04-devops-and-cloud-infrastructure.md#topic-1)
 2. [🐧 1. Linux & Shell Scripting: The Foundation of Everything](04-devops-and-cloud-infrastructure.md#topic-2)
 3. [🌿 2. Git & Git Workflows: The Time Machine of Engineering](04-devops-and-cloud-infrastructure.md#topic-3)
@@ -147,8 +151,9 @@
 </details>
 
 <details>
-<summary><strong>5. 🔒 Section 5: Cyber & Application Security</strong> (20 sections) — <a href="05-cyber-and-application-security.md">open chapter</a></summary>
+<summary><strong>5. 🔒 Section 5: Cyber & Application Security</strong> (20 sections)</summary>
 
+- **Full Chapter:** [🔒 Section 5: Cyber & Application Security](05-cyber-and-application-security.md)
 1. [🛡️ 1. OWASP Top 10 & Threat Modeling](05-cyber-and-application-security.md#topic-1)
 2. [💉 2. Injection Flaws (SQL Injection, Command Injection, NoSQLi)](05-cyber-and-application-security.md#topic-2)
 3. [🎭 3. XSS & Input Sanitization](05-cyber-and-application-security.md#topic-3)

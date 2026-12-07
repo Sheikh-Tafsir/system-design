@@ -19,8 +19,9 @@
 ## Quick Section Outline
 
 <details>
-<summary><strong>1. 🚀 Section 1: Web Rendering & Architecture</strong> (21 sections) — <a href="01-rendering.md">open chapter</a></summary>
+<summary><strong>1. 🚀 Section 1: Web Rendering & Architecture</strong> (21 sections)</summary>
 
+- **Full Chapter:** [🚀 Section 1: Web Rendering & Architecture](01-rendering.md)
 1. [🌟 The Big Picture: Why Rendering Architecture Makes or Breaks Modern Web Apps](01-rendering.md#topic-1)
 2. [🌐 1. Web Rendering & Architecture Overview](01-rendering.md#topic-2)
 3. [⚡ 2. Client-Side Rendering (CSR) vs. Server-Side Rendering (SSR)](01-rendering.md#topic-3)
@@ -46,8 +47,9 @@
 </details>
 
 <details>
-<summary><strong>2. ⚡ Section 2: Frontend Performance Secrets</strong> (22 sections) — <a href="02-performance.md">open chapter</a></summary>
+<summary><strong>2. ⚡ Section 2: Frontend Performance Secrets</strong> (22 sections)</summary>
 
+- **Full Chapter:** [⚡ Section 2: Frontend Performance Secrets](02-performance.md)
 1. [🌐 The Big Picture: The Orchestrated Symphony of the Browser](02-performance.md#topic-1)
 2. [🎨 1. First Contentful Paint (FCP)](02-performance.md#topic-2)
 3. [⏱️ 2. Time to First Byte (TTFB)](02-performance.md#topic-3)
@@ -74,8 +76,9 @@
 </details>
 
 <details>
-<summary><strong>3. 🧠 Section 3: Mastering State Management</strong> (21 sections) — <a href="03-state-management.md">open chapter</a></summary>
+<summary><strong>3. 🧠 Section 3: Mastering State Management</strong> (21 sections)</summary>
 
+- **Full Chapter:** [🧠 Section 3: Mastering State Management](03-state-management.md)
 1. [🗺️ The Big Picture: Why State Management Makes or Breaks Modern Web Apps](03-state-management.md#topic-1)
 2. [🌐 1. Local vs. Global vs. Server State](03-state-management.md#topic-2)
 3. [🐻 2. Context API & Zustand](03-state-management.md#topic-3)
@@ -101,8 +104,9 @@
 </details>
 
 <details>
-<summary><strong>4. 🌐 Section 4: Modern Web Networking</strong> (21 sections) — <a href="04-networking.md">open chapter</a></summary>
+<summary><strong>4. 🌐 Section 4: Modern Web Networking</strong> (21 sections)</summary>
 
+- **Full Chapter:** [🌐 Section 4: Modern Web Networking](04-networking.md)
 1. [🌐 The Big Picture: Why Modern Web Networking Matters](04-networking.md#topic-1)
 2. [1. 🍽️ REST vs. GraphQL Architectures](04-networking.md#topic-2)
 3. [2. ⚡ WebSockets vs. Server-Sent Events (SSE)](04-networking.md#topic-3)
@@ -128,8 +132,9 @@
 </details>
 
 <details>
-<summary><strong>5. 💾 Section 5: Caching Strategies & Offline-First</strong> (21 sections) — <a href="05-caching.md">open chapter</a></summary>
+<summary><strong>5. 💾 Section 5: Caching Strategies & Offline-First</strong> (21 sections)</summary>
 
+- **Full Chapter:** [💾 Section 5: Caching Strategies & Offline-First](05-caching.md)
 1. [🗺️ The Big Picture](05-caching.md#topic-1)
 2. [1. 🌐 Browser Cache: How Browsers Store and Reuse Resources](05-caching.md#topic-2)
 3. [2. ⚙️ Service Workers: Proxy Scripts for Caching and Offline](05-caching.md#topic-3)
@@ -155,8 +160,9 @@
 </details>
 
 <details>
-<summary><strong>6. 🏗️ Section 6: Frontend Architecture at Scale</strong> (21 sections) — <a href="06-architecture.md">open chapter</a></summary>
+<summary><strong>6. 🏗️ Section 6: Frontend Architecture at Scale</strong> (21 sections)</summary>
 
+- **Full Chapter:** [🏗️ Section 6: Frontend Architecture at Scale](06-architecture.md)
 1. [1. 🧩 Component Design - Building Reusable, Composable UI Components](06-architecture.md#topic-1)
 2. [2. 🎨 Design Systems - Shared Component Libraries and Style Guides](06-architecture.md#topic-2)
 3. [3. ⚛️ Atomic Design - Atoms, Molecules, Organisms, Templates, Pages](06-architecture.md#topic-3)
@@ -182,8 +188,9 @@
 </details>
 
 <details>
-<summary><strong>7. 🛡️ Section 7: Web Security Essentials</strong> (21 sections) — <a href="07-security.md">open chapter</a></summary>
+<summary><strong>7. 🛡️ Section 7: Web Security Essentials</strong> (21 sections)</summary>
 
+- **Full Chapter:** [🛡️ Section 7: Web Security Essentials](07-security.md)
 1. [🌐 The Big Picture: Why Web Security is a System, Not a Feature](07-security.md#topic-1)
 2. [1. 🛡️ XSS (Cross-Site Scripting) Attacks & Defenses](07-security.md#topic-2)
 3. [2. 🎣 CSRF (Cross-Site Request Forgery)](07-security.md#topic-3)
@@ -209,8 +216,9 @@
 </details>
 
 <details>
-<summary><strong>8. ♿ Section 8: Accessibility & Internationalization</strong> (22 sections) — <a href="08-accessibility-and-i18n.md">open chapter</a></summary>
+<summary><strong>8. ♿ Section 8: Accessibility & Internationalization</strong> (22 sections)</summary>
 
+- **Full Chapter:** [♿ Section 8: Accessibility & Internationalization](08-accessibility-and-i18n.md)
 1. [🌍 The Big Picture: Universal Access as a Core Architecture](08-accessibility-and-i18n.md#topic-1)
 2. [1. 🏗️ Semantic HTML: Using the Right HTML Elements for Meaning](08-accessibility-and-i18n.md#topic-2)
 3. [2. 🏷️ ARIA Roles: Accessible Rich Internet Application Attributes](08-accessibility-and-i18n.md#topic-3)
@@ -237,8 +245,9 @@
 </details>
 
 <details>
-<summary><strong>9. 🔍 Section 9: Observability, Testing & Delivery</strong> (21 sections) — <a href="09-observability-testing-and-delivery.md">open chapter</a></summary>
+<summary><strong>9. 🔍 Section 9: Observability, Testing & Delivery</strong> (21 sections)</summary>
 
+- **Full Chapter:** [🔍 Section 9: Observability, Testing & Delivery](09-observability-testing-and-delivery.md)
 1. [🌐 The Big Picture: Why Shipping with Confidence Demands the Full Loop](09-observability-testing-and-delivery.md#topic-1)
 2. [1. 🚨 Error Tracking: Capturing & Categorizing Frontend Errors](09-observability-testing-and-delivery.md#topic-2)
 3. [2. 🛡️ Sentry: Error Monitoring Setup & Best Practices](09-observability-testing-and-delivery.md#topic-3)

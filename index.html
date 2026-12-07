@@ -9,15 +9,22 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <style>
     :root { --sidebar-width: 20rem; --content-max-width: 58rem; }
-    .mermaid { text-align: center; margin: 1.25rem 0; }
+    pre.mermaid { background: transparent !important; text-align: center; margin: 1.25rem 0; padding: 0; border: 0; }
   </style>
 </head>
 <body>
   <div id="app">Loading Tech Interview Masterclass...</div>
   <script>
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
     window.$docsify = {
       name: 'Tech Interview Masterclass',
       loadSidebar: true,
+      relativePath: true,
       subMaxLevel: 2,
       auto2top: true,
       search: {
@@ -34,18 +41,25 @@
         renderer: {
           code: function (code, lang) {
             if (lang === 'mermaid') {
-              return '<div class="mermaid">' + code + '</div>';
+              return '<pre class="mermaid">' + escapeHtml(code) + '</pre>';
             }
             return this.origin.code.apply(this, arguments);
           }
         }
       },
       plugins: [
-        function (hook) {
+        function (hook, vm) {
           hook.doneEach(function () {
             if (window.mermaid) {
               mermaid.initialize({ startOnLoad: false, theme: 'dark' });
               mermaid.run({ querySelector: '.mermaid' });
+            }
+            var qid = vm && vm.route && vm.route.query && vm.route.query.id;
+            if (qid) {
+              var el = document.getElementById(qid) || document.querySelector('[name="' + CSS.escape(qid) + '"]');
+              if (el) {
+                setTimeout(function () { el.scrollIntoView({ behavior: 'smooth' }); }, 60);
+              }
             }
           });
         }
